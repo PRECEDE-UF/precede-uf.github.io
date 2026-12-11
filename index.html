@@ -98,52 +98,88 @@
 
   <section id="team" class="card">
     <h2>Team</h2>
-    <!-- TODO: team group photo. Put the file in figures/ and uncomment:
+
+    <!-- Group photo placeholder. When the photo is ready, replace the whole
+         <div class="team-photo-placeholder">...</div> with:
+         <img src="figures/team.jpg" alt="The PRECEDE II team"> -->
     <figure class="team-photo">
-      <img src="figures/team.jpg" alt="The PRECEDE II team">
-    </figure> -->
-    <h3 class="subheading">Principal Investigators</h3>
+      <div class="team-photo-placeholder">
+        <svg viewBox="0 0 64 40" width="64" height="40" aria-hidden="true">
+          <circle cx="14" cy="14" r="6"/><path d="M2 38c0-8 5-13 12-13s12 5 12 13z"/>
+          <circle cx="50" cy="14" r="6"/><path d="M38 38c0-8 5-13 12-13s12 5 12 13z"/>
+          <circle cx="32" cy="10" r="7.5" class="front"/><path class="front" d="M17 40c0-10 6-16 15-16s15 6 15 16z"/>
+        </svg>
+        <span>Team photo coming soon</span>
+      </div>
+    </figure>
+
+    <!-- Individual photos: replace <span class="avatar">XX</span> with
+         <img class="avatar" src="figures/people/NAME.jpg" alt=""> -->
+    <h3 class="team-group">Principal Investigators</h3>
     <div class="people">
       <div class="person">
-        <p class="name"><a href="https://phhp.ufl.edu/profile/price-catherine/">Catherine Price, Ph.D., ABPP/CN</a></p>
-        <p>Professor, Department of Clinical and Health Psychology</p>
-        <p>Director, <a href="https://anest.ufl.edu/clinical-divisions/perioperative-cognitive-anesthesia-network/">Perioperative Cognitive Anesthesia Network (PeCAN)</a></p>
-        <p class="profile-links"><a href="https://scholar.google.com/citations?user=lpUxjHAAAAAJ&amp;hl=en">Google Scholar</a></p>
+        <span class="avatar" aria-hidden="true">CP</span>
+        <div>
+          <p class="name"><a href="https://phhp.ufl.edu/profile/price-catherine/">Catherine Price, Ph.D., ABPP/CN</a></p>
+          <p>Professor, Department of Clinical and Health Psychology</p>
+          <p>Director, <a href="https://anest.ufl.edu/clinical-divisions/perioperative-cognitive-anesthesia-network/">Perioperative Cognitive Anesthesia Network (PeCAN)</a></p>
+          <p class="profile-links"><a href="https://scholar.google.com/citations?user=lpUxjHAAAAAJ&amp;hl=en">Google Scholar</a></p>
+        </div>
       </div>
       <div class="person">
-        <p class="name">Parisa Rashidi, Ph.D.</p>
-        <p>Professor, J. Crayton Pruitt Family Department of Biomedical Engineering</p>
-        <!-- TODO: add link to the i-HEAL lab website -->
-        <p>Director, Intelligent Health Lab (i-HEAL)</p>
-        <p class="profile-links"><a href="https://scholar.google.com/citations?user=Rtej0FIAAAAJ&amp;hl=en">Google Scholar</a></p>
+        <span class="avatar" aria-hidden="true">PR</span>
+        <div>
+          <p class="name">Parisa Rashidi, Ph.D.</p>
+          <p>Professor, J. Crayton Pruitt Family Department of Biomedical Engineering</p>
+          <!-- TODO: add link to the i-HEAL lab website -->
+          <p>Director, Intelligent Health Lab (i-HEAL)</p>
+          <p class="profile-links"><a href="https://scholar.google.com/citations?user=Rtej0FIAAAAJ&amp;hl=en">Google Scholar</a></p>
+        </div>
       </div>
     </div>
-    <h3 class="subheading">Co-Investigators</h3>
+
+    <h3 class="team-group">Co-Investigators</h3>
     <ul class="members">
-      <li><a href="https://scholar.google.com/citations?user=lZdaJt0AAAAJ&amp;hl=en">David Libon</a></li>
-      <li><a href="https://anest.ufl.edu/profile/garvan-cyndi/">Cyndi Garvan</a></li>
-      <li><a href="https://anest.ufl.edu/profile/kizza-rosie/">Rosie Kizza</a></li>
+      <li class="member">
+        <span class="avatar" aria-hidden="true">DL</span>
+        <p class="name"><a href="https://scholar.google.com/citations?user=lZdaJt0AAAAJ&amp;hl=en">David Libon</a></p>
+        <p class="role">Co-Investigator</p>
+      </li>
+      <li class="member">
+        <span class="avatar" aria-hidden="true">CG</span>
+        <p class="name"><a href="https://anest.ufl.edu/profile/garvan-cyndi/">Cyndi Garvan</a></p>
+        <p class="role">Co-Investigator</p>
+      </li>
+      <li class="member">
+        <span class="avatar" aria-hidden="true">RK</span>
+        <p class="name"><a href="https://anest.ufl.edu/profile/kizza-rosie/">Rosie Kizza</a></p>
+        <p class="role">Co-Investigator</p>
+      </li>
     </ul>
-    <h3 class="subheading">Postdoctoral Researchers</h3>
+
+    <h3 class="team-group">Lab Members</h3>
     <ul class="members">
-      <li>Jessica Sena</li>
+      <li class="member">
+        <span class="avatar" aria-hidden="true">JS</span>
+        <p class="name">Jessica Sena</p>
+        <p class="role">Postdoctoral Researcher</p>
+      </li>
+      <li class="member">
+        <span class="avatar" aria-hidden="true">JZ</span>
+        <p class="name">Jiaqing Zhang</p>
+        <p class="role">Ph.D. Student</p>
+      </li>
+      <li class="member">
+        <span class="avatar" aria-hidden="true">JR</span>
+        <p class="name">Jordan Rosen</p>
+        <p class="role">Ph.D. Student</p>
+      </li>
+      <li class="member">
+        <span class="avatar" aria-hidden="true">KP</span>
+        <p class="name">Kathryn Pendleton</p>
+        <p class="role">Research Staff</p>
+      </li>
     </ul>
-    <h3 class="subheading">Ph.D. Students</h3>
-    <ul class="members">
-      <li>Jiaqing Zhang</li>
-      <li>Jordan Rosen</li>
-    </ul>
-    <h3 class="subheading">Research Staff</h3>
-    <ul class="members">
-      <li>Kathryn Pendleton</li>
-    </ul>
-    <!-- <h3 class="subheading">Participating Units</h3>
-    <ul>
-      <li>Herbert Wertheim College of Engineering</li>
-      <li>College of Public Health and Health Professions</li>
-      <li>College of Medicine</li>
-      <li>UF Health Perioperative Cognitive Anesthesia Network (PeCAN)</li>
-    </ul> -->
   </section>
 
   <section id="repositories" class="card">
